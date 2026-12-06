@@ -1,0 +1,954 @@
+{
+  "categories": [
+    "Drawings",
+    "mixed media",
+    "Paintings",
+    "Watercolours"
+  ],
+  "artworks": [
+    {
+      "id": "caribbean-reef-squid-03",
+      "title": "caribbean reef squid 03",
+      "category": "Paintings",
+      "image": "images/artworks/caribbean-reef-squid-03.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "90 cm x 60 cm"
+    },
+    {
+      "id": "caribbean-reef-squid-02",
+      "title": "caribbean reef squid 02",
+      "category": "Paintings",
+      "image": "images/artworks/caribbean-reef-squid-02.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "90 cm x 60 cm"
+    },
+    {
+      "id": "caribbean-reef-squid-01",
+      "title": "caribbean reef squid 01",
+      "category": "Paintings",
+      "image": "images/artworks/caribbean-reef-squid-01.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "90 cm x 60 cm"
+    },
+    {
+      "id": "argonauts",
+      "title": "Argonauts",
+      "category": "Paintings",
+      "image": "images/artworks/argonauts.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "100 cm x 170 cm"
+    },
+    {
+      "id": "pike-killifish",
+      "title": "Pike Killifish",
+      "category": "Paintings",
+      "image": "images/artworks/pike-killifish.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 150 cm"
+    },
+    {
+      "id": "veracruz-03-tricolored-cichlid",
+      "title": "Veracruz 03 tricolored cichlid",
+      "category": "Paintings",
+      "image": "images/artworks/veracruz-03-tricolored-cichlid.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 150 cm"
+    },
+    {
+      "id": "veracruz-04-tropical-gar",
+      "title": "Veracruz 04 tropical gar",
+      "category": "Paintings",
+      "image": "images/artworks/veracruz-04-tropical-gar.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 150 cm"
+    },
+    {
+      "id": "morelos",
+      "title": "Morelos",
+      "category": "Paintings",
+      "image": "images/artworks/morelos.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "115 cm x 135 cm"
+    },
+    {
+      "id": "ajusco-03-axolotl",
+      "title": "Ajusco 03 axolotl",
+      "category": "Paintings",
+      "image": "images/artworks/ajusco-03-axolotl.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 150 cm"
+    },
+    {
+      "id": "ajusco-02-axolotl",
+      "title": "Ajusco 02 Axolotl",
+      "category": "Paintings",
+      "image": "images/artworks/ajusco-02-axolotl.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "70 cm x 100 cm"
+    },
+    {
+      "id": "ajusco-01-axolotl",
+      "title": "Ajusco 01 Axolotl",
+      "category": "Paintings",
+      "image": "images/artworks/ajusco-01-axolotl.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "60 cm x 90 cm"
+    },
+    {
+      "id": "veracruz-02",
+      "title": "Veracruz 02",
+      "category": "Paintings",
+      "image": "images/artworks/veracruz-02.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 60 cm"
+    },
+    {
+      "id": "veracruz-01",
+      "title": "Veracruz 01",
+      "category": "Paintings",
+      "image": "images/artworks/veracruz-01.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "100 cm x 80 cm"
+    },
+    {
+      "id": "european-smelt",
+      "title": "European Smelt",
+      "category": "Paintings",
+      "image": "images/artworks/european-smelt.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 150 cm"
+    },
+    {
+      "id": "728-2",
+      "title": "Allis shad",
+      "category": "Paintings",
+      "image": "images/artworks/728-2.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 150 cm"
+    },
+    {
+      "id": "greater-spotted-dogfish",
+      "title": "Greater spotted dogfish",
+      "category": "Paintings",
+      "image": "images/artworks/greater-spotted-dogfish.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "110 cm x 130 cm"
+    },
+    {
+      "id": "spiny-dogfish",
+      "title": "Spiny dogfish",
+      "category": "Paintings",
+      "image": "images/artworks/spiny-dogfish.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "110 cm x 130 cm"
+    },
+    {
+      "id": "grenadiers",
+      "title": "Grenadiers",
+      "category": "Paintings",
+      "image": "images/artworks/grenadiers.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "130 cm x 150 cm"
+    },
+    {
+      "id": "common-octopus",
+      "title": "common octopus",
+      "category": "Paintings",
+      "image": "images/artworks/common-octopus.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "110 cm x 90 cm"
+    },
+    {
+      "id": "mediterranean-moray-eel",
+      "title": "Mediterranean moray eel",
+      "category": "Paintings",
+      "image": "images/artworks/mediterranean-moray-eel.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "145 cm x 115 cm"
+    },
+    {
+      "id": "vampire-squid",
+      "title": "Vampire Squid",
+      "category": "Paintings",
+      "image": "images/artworks/vampire-squid.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "150 cm x 120 cm"
+    },
+    {
+      "id": "silver-john-dory",
+      "title": "Silver john dory",
+      "category": "Paintings",
+      "image": "images/artworks/silver-john-dory.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "70 cm x 50 cm"
+    },
+    {
+      "id": "tadpoles",
+      "title": "tadpoles",
+      "category": "Paintings",
+      "image": "images/artworks/tadpoles.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "135 cm x 105 cm"
+    },
+    {
+      "id": "chainsaw-lobsters",
+      "title": "Chainsaw lobsters",
+      "category": "Paintings",
+      "image": "images/artworks/chainsaw-lobsters.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "160 cm x 120 cm"
+    },
+    {
+      "id": "yeti-crab",
+      "title": "Yeti crab",
+      "category": "Paintings",
+      "image": "images/artworks/yeti-crab.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "160 cm x 120 cm"
+    },
+    {
+      "id": "northern-pike",
+      "title": "Northern pike",
+      "category": "Paintings",
+      "image": "images/artworks/northern-pike.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "120 cm x 160 cm"
+    },
+    {
+      "id": "green-spotted-pufferfish",
+      "title": "Green spotted pufferfish",
+      "category": "Paintings",
+      "image": "images/artworks/green-spotted-pufferfish.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "120 cm x 160 cm"
+    },
+    {
+      "id": "california-spiny-lobster",
+      "title": "California spiny lobster",
+      "category": "Paintings",
+      "image": "images/artworks/california-spiny-lobster.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "120 cm x 160 cm"
+    },
+    {
+      "id": "three-spined-sticklebacks-2",
+      "title": "Three-spined sticklebacks",
+      "category": "Paintings",
+      "image": "images/artworks/three-spined-sticklebacks-2.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "69 cm x 99 cm"
+    },
+    {
+      "id": "common-newts-2",
+      "title": "Common newts",
+      "category": "Paintings",
+      "image": "images/artworks/common-newts-2.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "84 cm x 84 cm"
+    },
+    {
+      "id": "pacific-oysters",
+      "title": "Pacific Oysters",
+      "category": "Paintings",
+      "image": "images/artworks/pacific-oysters.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "84 cm x 38 cm"
+    },
+    {
+      "id": "ghostfish",
+      "title": "Ghostfish",
+      "category": "Paintings",
+      "image": "images/artworks/ghostfish.jpg",
+      "medium": "Oilpaint on canvas",
+      "dimensions": "84 cm x 84 cm"
+    },
+    {
+      "id": "fringeheads",
+      "title": "Fringeheads",
+      "category": "Paintings",
+      "image": "images/artworks/fringeheads.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "90 cm x 135 cm"
+    },
+    {
+      "id": "deepsea-hatchetfish",
+      "title": "Deepsea Hatchetfish",
+      "category": "Paintings",
+      "image": "images/artworks/deepsea-hatchetfish.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "100 cm x 80 cm"
+    },
+    {
+      "id": "viperfish",
+      "title": "Viperfish",
+      "category": "Paintings",
+      "image": "images/artworks/viperfish.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "114 cm x 163 cm"
+    },
+    {
+      "id": "07-2",
+      "title": "Thornback rays",
+      "category": "Paintings",
+      "image": "images/artworks/07-2.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 160 cm"
+    },
+    {
+      "id": "jungle-squid",
+      "title": "Jungle Squid",
+      "category": "Paintings",
+      "image": "images/artworks/jungle-squid.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "105 cm x 160 cm"
+    },
+    {
+      "id": "06-2",
+      "title": "Sea dragons",
+      "category": "Paintings",
+      "image": "images/artworks/06-2.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "90 cm x 67 cm"
+    },
+    {
+      "id": "sea-angels",
+      "title": "Sea Angels",
+      "category": "Paintings",
+      "image": "images/artworks/sea-angels.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "100 cm x 77 cm"
+    },
+    {
+      "id": "05-2",
+      "title": "Cornrippers",
+      "category": "Paintings",
+      "image": "images/artworks/05-2.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "90 cm x 67 cm"
+    },
+    {
+      "id": "04-2",
+      "title": "European catfish",
+      "category": "Paintings",
+      "image": "images/artworks/04-2.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "120 cm x 163 cm"
+    },
+    {
+      "id": "halibut-forest",
+      "title": "Halibut forest",
+      "category": "Paintings",
+      "image": "images/artworks/halibut-forest.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "115 cm x 163 cm"
+    },
+    {
+      "id": "jellyfish-sundown",
+      "title": "Jellyfish sundown",
+      "category": "Paintings",
+      "image": "images/artworks/jellyfish-sundown.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "115 cm x 163 cm"
+    },
+    {
+      "id": "01-2",
+      "title": "Monk fish",
+      "category": "Paintings",
+      "image": "images/artworks/01-2.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "100 cm x 100 cm"
+    },
+    {
+      "id": "herbarium-17",
+      "title": "Herbarium 17",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-17.jpg",
+      "medium": "mixed Media",
+      "dimensions": "35 cm x 27 cm"
+    },
+    {
+      "id": "herbarium-mx-16",
+      "title": "Herbarium MX 16",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-mx-16.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "35 cm x 27 cm"
+    },
+    {
+      "id": "herbarium-mx-15",
+      "title": "Herbarium MX 15",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-mx-15.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "35 cm x 27 cm"
+    },
+    {
+      "id": "herbarium-mx-14",
+      "title": "Herbarium MX 14",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-mx-14.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "35 cm x 27 cm"
+    },
+    {
+      "id": "herbarium-mx-12",
+      "title": "Herbarium MX 13",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-mx-12.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "35 cm x 23 cm"
+    },
+    {
+      "id": "herbarium-mx-111",
+      "title": "Herbarium MX 11",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-mx-111.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "35 cm x 23 cm"
+    },
+    {
+      "id": "herbarium-mx-10",
+      "title": "Herbarium MX 10",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-mx-10.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "35 cm x 23 cm"
+    },
+    {
+      "id": "herbarium-northern-pike",
+      "title": "Herbarium Northern pike",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-northern-pike.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "69 cm x 99 cm"
+    },
+    {
+      "id": "03-jpg",
+      "title": "Lampreys",
+      "category": "Paintings",
+      "image": "images/artworks/03-jpg.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "100 cm x 160 cm"
+    },
+    {
+      "id": "herbarium-common-roach",
+      "title": "Herbarium common roach",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-common-roach.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "69 cm x 99 cm"
+    },
+    {
+      "id": "herbarium-carp",
+      "title": "Herbarium Carp",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-carp.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "69 cm x 99 cm"
+    },
+    {
+      "id": "herbarium-15",
+      "title": "Herbarium 15",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-15.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "25,5 cm x 19,5 cm"
+    },
+    {
+      "id": "herbarium-14",
+      "title": "Herbarium 14",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-14.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "105 cm x 63 cm"
+    },
+    {
+      "id": "herbarium-calamari",
+      "title": "Herbarium Calamari",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-calamari.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "63 cm x 105 cm"
+    },
+    {
+      "id": "herbarium-11",
+      "title": "Herbarium 11",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-11.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "35 cm x 39 cm"
+    },
+    {
+      "id": "detail-herbarium-10",
+      "title": "detail Herbarium 10",
+      "category": "mixed media",
+      "image": "images/artworks/detail-herbarium-10.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "original: 28,5 cm x 23 cm"
+    },
+    {
+      "id": "herbarium-10",
+      "title": "Herbarium 10",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-10.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "28,5 cm x 23 cm"
+    },
+    {
+      "id": "herbarium-09",
+      "title": "Herbarium 09",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-09.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "30 cm x 21 cm"
+    },
+    {
+      "id": "herbarium-08",
+      "title": "Herbarium 08",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-08.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "30 cm x 17,5 cm"
+    },
+    {
+      "id": "herbarium-07",
+      "title": "Herbarium 07",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-07.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "17,5 cm x 30 cm"
+    },
+    {
+      "id": "detail-herbarium-06",
+      "title": "detail Herbarium 06",
+      "category": "mixed media",
+      "image": "images/artworks/detail-herbarium-06.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "original: 30 cm x 21 cm"
+    },
+    {
+      "id": "herbarium-06",
+      "title": "Herbarium 06",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-06.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "30 cm x 21 cm"
+    },
+    {
+      "id": "herbarium-05",
+      "title": "Herbarium 05",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-05.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "30 cm x 21 cm"
+    },
+    {
+      "id": "detail-herbarium-04",
+      "title": "detail Herbarium 04",
+      "category": "mixed media",
+      "image": "images/artworks/detail-herbarium-04.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "original: 28,5 cm x 23 cm"
+    },
+    {
+      "id": "herbarium-04",
+      "title": "Herbarium 04",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-04.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "28,5 cm x 23 cm"
+    },
+    {
+      "id": "detail-herbarium-03",
+      "title": "detail Herbarium 03",
+      "category": "mixed media",
+      "image": "images/artworks/detail-herbarium-03.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "original: 30 cm x 21 cm"
+    },
+    {
+      "id": "herbarium-03",
+      "title": "Herbarium 03",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-03.jpg",
+      "medium": "Mixed Media",
+      "dimensions": "30 cm x 21 cm"
+    },
+    {
+      "id": "herbarium-02",
+      "title": "Herbarium 02",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-02.jpg",
+      "medium": "",
+      "dimensions": "30 cm x 21 cm"
+    },
+    {
+      "id": "herbarium-01",
+      "title": "Herbarium 01",
+      "category": "mixed media",
+      "image": "images/artworks/herbarium-01.jpg",
+      "medium": "mixed media",
+      "dimensions": "24,5 cm x 45 cm"
+    },
+    {
+      "id": "crab-01",
+      "title": "Notopus-dorsipes",
+      "category": "Paintings",
+      "image": "images/artworks/crab-01.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "28,5 cm  x 24,5 cm"
+    },
+    {
+      "id": "crab-02",
+      "title": "Parthenope-longimanus",
+      "category": "Paintings",
+      "image": "images/artworks/crab-02.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "24,5 cm  x 28,5 cm"
+    },
+    {
+      "id": "crab-03",
+      "title": "Pachycheles-tuerkayi",
+      "category": "Paintings",
+      "image": "images/artworks/crab-03.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "24,5 cm  x 28,5 cm"
+    },
+    {
+      "id": "crab-04",
+      "title": "Calappa-undulata",
+      "category": "Paintings",
+      "image": "images/artworks/crab-04.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "24,5 cm  x 28,5 cm"
+    },
+    {
+      "id": "crab-05",
+      "title": "Ranina-ranina",
+      "category": "Paintings",
+      "image": "images/artworks/crab-05.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "28,5 cm  x 24,5 cm"
+    },
+    {
+      "id": "crab-06",
+      "title": "Albunea-paretii",
+      "category": "Paintings",
+      "image": "images/artworks/crab-06.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "28,5 cm  x 24,5 cm"
+    },
+    {
+      "id": "crab-07",
+      "title": "Paralectuca-splendida",
+      "category": "Paintings",
+      "image": "images/artworks/crab-07.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "24,5 cm  x 28,5 cm"
+    },
+    {
+      "id": "crab-08",
+      "title": "Sayamia-melano-dactylus",
+      "category": "Paintings",
+      "image": "images/artworks/crab-08.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "24,5 cm x 28,5 cm"
+    },
+    {
+      "id": "crab-09",
+      "title": "Uca-maracoani",
+      "category": "Paintings",
+      "image": "images/artworks/crab-09.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "24,5 cm x 28,5 cm"
+    },
+    {
+      "id": "crab-10",
+      "title": "Banareia-palmeri",
+      "category": "Paintings",
+      "image": "images/artworks/crab-10.jpg",
+      "medium": "egg tempera on wooden panel",
+      "dimensions": "24,5 cm x 28,5 cm"
+    },
+    {
+      "id": "atlantic-cod",
+      "title": "Atlantic cod",
+      "category": "Paintings",
+      "image": "images/artworks/atlantic-cod.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "59 cm x 45 cm"
+    },
+    {
+      "id": "atlantic-horse-mackerel",
+      "title": "Atlantic horse mackerel",
+      "category": "Paintings",
+      "image": "images/artworks/atlantic-horse-mackerel.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "51 cm x 40 cm"
+    },
+    {
+      "id": "zeewolf",
+      "title": "Zeewolf",
+      "category": "Paintings",
+      "image": "images/artworks/zeewolf.jpg",
+      "medium": "oilpaint on canvas",
+      "dimensions": "46 cm x 77 cm"
+    },
+    {
+      "id": "andean-condor-01",
+      "title": "Andean condor 01",
+      "category": "Paintings",
+      "image": "images/artworks/andean-condor-01.jpg",
+      "medium": "egg tempera on canvas",
+      "dimensions": "114 cm x 114 cm"
+    },
+    {
+      "id": "lappet-faced-vulture-01",
+      "title": "Lappet-faced vulture 01",
+      "category": "Paintings",
+      "image": "images/artworks/lappet-faced-vulture-01.jpg",
+      "medium": "egg tempera on canvas",
+      "dimensions": "150 cm x 97 cm"
+    },
+    {
+      "id": "andean-condor-02",
+      "title": "Andean condor 02",
+      "category": "Paintings",
+      "image": "images/artworks/andean-condor-02.jpg",
+      "medium": "egg tempera on canvas",
+      "dimensions": "186 cm x 105 cm"
+    },
+    {
+      "id": "lappet-faced-vulture-02",
+      "title": "Lappet-faced vulture 02",
+      "category": "Paintings",
+      "image": "images/artworks/lappet-faced-vulture-02.jpg",
+      "medium": "egg tempera on canvas",
+      "dimensions": "110 cm x 110 cm"
+    },
+    {
+      "id": "lappet-faced-vulture-03",
+      "title": "Lappet-faced vulture 03",
+      "category": "Paintings",
+      "image": "images/artworks/lappet-faced-vulture-03.jpg",
+      "medium": "egg tempera on canvas",
+      "dimensions": "100 cm x 210 cm"
+    },
+    {
+      "id": "lappet-faced-vulture-04",
+      "title": "Lappet-faced vulture 04",
+      "category": "Paintings",
+      "image": "images/artworks/lappet-faced-vulture-04.jpg",
+      "medium": "egg tempera on canvas",
+      "dimensions": "124 cm x 124 cm"
+    },
+    {
+      "id": "rabbit-10",
+      "title": "Rabbit 10",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-10.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "25 cm x 16 cm"
+    },
+    {
+      "id": "rabbit-09",
+      "title": "Rabbit 09",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-09.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "16 cm x 25 cm"
+    },
+    {
+      "id": "rabbit-08",
+      "title": "Rabbit 08",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-08.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "16 cm x 25 cm"
+    },
+    {
+      "id": "rabbit-07",
+      "title": "Rabbit 07",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-07.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "25 cm x 16 cm"
+    },
+    {
+      "id": "rabbit-06",
+      "title": "Rabbit 06",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-06.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "25 cm x 16 cm"
+    },
+    {
+      "id": "rabbit-05",
+      "title": "Rabbit 05",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-05.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "25 cm x 16 cm"
+    },
+    {
+      "id": "rabbit-04",
+      "title": "Rabbit 04",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-04.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "25 cm x 16 cm"
+    },
+    {
+      "id": "rabbit-03",
+      "title": "Rabbit 03",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-03.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "25 cm x 16 cm"
+    },
+    {
+      "id": "rabbit-02",
+      "title": "Rabbit 02",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-02.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "16 cm x 25 cm"
+    },
+    {
+      "id": "rabbit-01-2",
+      "title": "Rabbit 01",
+      "category": "Watercolours",
+      "image": "images/artworks/rabbit-01-2.jpg",
+      "medium": "watercolour on paper",
+      "dimensions": "16 cm x 25 cm"
+    },
+    {
+      "id": "bulleye",
+      "title": "bulleye",
+      "category": "Drawings",
+      "image": "images/artworks/bulleye.jpg",
+      "medium": "pencil on paper",
+      "dimensions": "24 cm x 34 cm"
+    },
+    {
+      "id": "pike-killifish-2",
+      "title": "Pike killifish",
+      "category": "Drawings",
+      "image": "images/artworks/pike-killifish-2.jpg",
+      "medium": "pencil on paper",
+      "dimensions": "24 cm x 34 cm"
+    },
+    {
+      "id": "argus-moray",
+      "title": "Argus Moray",
+      "category": "Drawings",
+      "image": "images/artworks/argus-moray.jpg",
+      "medium": "pencil on paper",
+      "dimensions": "24 cm x 34 cm"
+    },
+    {
+      "id": "ballyhoo",
+      "title": "Ballyhoo",
+      "category": "Drawings",
+      "image": "images/artworks/ballyhoo.jpg",
+      "medium": "pencil on paper",
+      "dimensions": "24 cm x 34 cm"
+    },
+    {
+      "id": "barberfish",
+      "title": "Barberfish",
+      "category": "Drawings",
+      "image": "images/artworks/barberfish.jpg",
+      "medium": "pencil on paper",
+      "dimensions": "24 cm x 34 cm"
+    },
+    {
+      "id": "lookdown",
+      "title": "lookdown",
+      "category": "Drawings",
+      "image": "images/artworks/lookdown.jpg",
+      "medium": "pencil on paper",
+      "dimensions": "24 cm x 34 cm"
+    },
+    {
+      "id": "harvestfish",
+      "title": "Harvestfish",
+      "category": "Drawings",
+      "image": "images/artworks/harvestfish.jpg",
+      "medium": "pencil on paper",
+      "dimensions": "24 cm x 34 cm"
+    },
+    {
+      "id": "weatherfish",
+      "title": "Weatherfish",
+      "category": "Drawings",
+      "image": "images/artworks/weatherfish.jpg",
+      "medium": "ink on paper",
+      "dimensions": "48 cm x 65 cm"
+    },
+    {
+      "id": "dogtooth-tuna",
+      "title": "Dogtooth tuna",
+      "category": "Drawings",
+      "image": "images/artworks/dogtooth-tuna.jpg",
+      "medium": "ink on paper",
+      "dimensions": "50 cm x 65 cm"
+    },
+    {
+      "id": "asp",
+      "title": "Asp",
+      "category": "Drawings",
+      "image": "images/artworks/asp.jpg",
+      "medium": "ink on paper",
+      "dimensions": "48 cm x 65 cm"
+    },
+    {
+      "id": "brown-trout",
+      "title": "Brown trout",
+      "category": "Drawings",
+      "image": "images/artworks/brown-trout.jpg",
+      "medium": "ink on paper",
+      "dimensions": "48 cm x 65 cm"
+    },
+    {
+      "id": "wahoo",
+      "title": "Wahoo",
+      "category": "Drawings",
+      "image": "images/artworks/wahoo.jpg",
+      "medium": "ink on paper",
+      "dimensions": "50 cm x 65 cm"
+    },
+    {
+      "id": "wels-catfish",
+      "title": "Wels catfish",
+      "category": "Drawings",
+      "image": "images/artworks/wels-catfish.jpg",
+      "medium": "ink on paper",
+      "dimensions": "48 cm x 65 cm"
+    },
+    {
+      "id": "alligator-gar",
+      "title": "Alligator gar",
+      "category": "Drawings",
+      "image": "images/artworks/alligator-gar.jpg",
+      "medium": "ink on paper",
+      "dimensions": "50 cm x 65 cm"
+    },
+    {
+      "id": "mahi-mahi",
+      "title": "Mahi mahi",
+      "category": "Drawings",
+      "image": "images/artworks/mahi-mahi.jpg",
+      "medium": "ink on paper",
+      "dimensions": "50 cm x 65 cm"
+    },
+    {
+      "id": "european-pike",
+      "title": "European pike",
+      "category": "Drawings",
+      "image": "images/artworks/european-pike.jpg",
+      "medium": "ink on paper",
+      "dimensions": "50 cm x 65 cm"
+    }
+  ]
+}

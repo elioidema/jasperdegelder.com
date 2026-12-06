@@ -1,0 +1,493 @@
+/* Base & Typography (matching Pure + pure-jdg child theme) */
+html, body {
+    padding: 0;
+    margin: 0;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    color: #333333;
+    background-color: #f0f3f3;
+    font-size: 16px;
+    line-height: 30px;
+}
+
+* {
+    outline: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #333333;
+    -webkit-transition: color 0.2s;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #666666;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.clear {
+    clear: both;
+}
+
+.clearfix:before,
+.clearfix:after,
+.container:before,
+.container:after,
+.row:before,
+.row:after {
+    display: table;
+    line-height: 0;
+    content: "";
+}
+
+.clearfix:after,
+.container:after,
+.row:after {
+    clear: both;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Open Sans", sans-serif;
+    color: #313131;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 20px;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+    font-size: 33px;
+    line-height: 50px;
+    letter-spacing: 20px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+    line-height: 30px;
+    letter-spacing: 16px;
+}
+
+h3 {
+    font-size: 24px;
+    line-height: 26px;
+    letter-spacing: 7px;
+}
+
+h4 {
+    font-size: 21px;
+    line-height: 23px;
+    letter-spacing: 4px;
+}
+
+h5 {
+    font-size: 17px;
+    line-height: 19px;
+    letter-spacing: 1px;
+}
+
+h6 {
+    font-size: 15px;
+    line-height: 17px;
+}
+
+/* Header & Footer */
+header {
+    padding: 30px 0;
+    background: none;
+}
+
+header a {
+    color: #333333;
+}
+
+footer {
+    background: #f0f3f3;
+    color: #484848;
+    font-size: 12px;
+    text-align: center;
+    padding: 35px 0;
+    margin-top: 40px;
+}
+
+/* Layout Grid */
+.container {
+    width: 1170px;
+    max-width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    box-sizing: border-box;
+}
+
+.wrapper.container {
+    background: none;
+}
+
+.row {
+    width: 100%;
+}
+
+.row [class*="span"] {
+    display: block;
+    float: left;
+    width: 100%;
+    min-height: 30px;
+    margin-left: 2.4590163934426%;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.row [class*="span"]:first-child {
+    margin-left: 0;
+}
+
+.row .span12 {
+    width: 100%;
+}
+
+.row .span8 {
+    width: 65.846994535519%;
+}
+
+.row .span4 {
+    width: 31.693989071038%;
+}
+
+.contentarea {
+    min-height: inherit;
+}
+
+.contentarea p {
+    margin-top: 0;
+}
+
+.contentarea ul {
+    padding-left: 0;
+}
+
+.contentarea ul li {
+    list-style: none !important;
+}
+
+/* Contact line on homepage */
+.module_html.span3 {
+    width: 100%;
+    margin-left: 0;
+    float: none;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.module_html.span3 p {
+    color: #484848;
+    font-size: 13px;
+    line-height: 13px;
+    margin-bottom: 0;
+}
+
+/* Filter & View Switcher Bar */
+.module_portfolio {
+    padding-bottom: 0;
+    margin-bottom: -40px;
+}
+
+.optionset {
+    margin: 0;
+    padding-left: 0;
+    text-align: center;
+    line-height: 13px;
+}
+
+.optionset li {
+    list-style: none;
+    margin-left: 0 !important;
+    margin-right: 30px;
+    display: inline-block;
+    line-height: 13px;
+}
+
+.optionset li:last-child {
+    margin-right: 0;
+}
+
+.optionset li a {
+    color: #484848;
+    font-size: 13px;
+    line-height: 13px;
+    cursor: pointer;
+}
+
+.optionset li a:hover,
+.optionset li.selected a {
+    color: #bfbfbf;
+}
+
+.grid_masonry_view {
+    background: url("../images/sprite.png") no-repeat 0 -22px transparent;
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    cursor: pointer;
+    margin-right: 15px !important;
+    -webkit-transition: all 0.2s;
+    transition: all 0.2s;
+}
+
+.inline_view {
+    background: url("../images/sprite.png") no-repeat -1px -33px transparent;
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    cursor: pointer;
+    -webkit-transition: all 0.2s;
+    transition: all 0.2s;
+}
+
+.grid_masonry_view:hover,
+.grid_masonry_view.active,
+.inline_view:hover,
+.inline_view.active {
+    opacity: 0.4;
+}
+
+/* Portfolio Masonry & List Views */
+.portfolio_block {
+    margin-top: 68px;
+}
+
+.portwrap {
+    margin-left: -50px;
+    position: relative;
+}
+
+.portfolio_item {
+    width: 20%;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.portwrap.masonry-ready .portfolio_item {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.portfolio_item .innerpadding {
+    padding-left: 50px;
+}
+
+.portfolio_item_img {
+    margin-bottom: 15px;
+    display: block;
+    overflow: hidden;
+    -webkit-transition: background-color 0.2s;
+    transition: background-color 0.2s;
+}
+
+.portfolio_item_img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    -webkit-backface-visibility: hidden;
+    -webkit-transition: all 0.2s;
+    transition: all 0.2s;
+}
+
+.now_grid_masonry_view .portfolio_item_img img:hover {
+    -webkit-transform: scale(1.2, 1.2);
+    transform: scale(1.2, 1.2);
+}
+
+.portfolio_item_title h4 {
+    color: #313131;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 0;
+    -webkit-transition: all 0.2s;
+    transition: all 0.2s;
+}
+
+.portfolio_item_title:hover h4 {
+    color: #333333;
+}
+
+.preview_categ {
+    color: #b5b5b5;
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.preview_categ a {
+    color: #b5b5b5;
+    -webkit-transition: all 0.2s;
+    transition: all 0.2s;
+}
+
+.preview_categ a:hover {
+    color: #333333;
+}
+
+/* Inline / List View */
+.portwrap.now_inline_view {
+    max-width: 1170px;
+    width: 100%;
+    margin: 0 auto !important;
+    height: auto !important;
+}
+
+.portwrap.now_inline_view .portfolio_item {
+    position: static !important;
+    width: 100% !important;
+    left: auto !important;
+    top: auto !important;
+}
+
+.now_inline_view .portfolio_item .innerpadding {
+    padding-left: 0;
+}
+
+/* Single Artwork Detail Page */
+.entry-title {
+    margin-top: -4px;
+    margin-bottom: 38px;
+    font-size: 24px;
+    color: #313131;
+    letter-spacing: 6px;
+    text-align: left;
+    line-height: 25px;
+}
+
+.single .entry-title {
+    text-align: left;
+}
+
+.single article {
+    text-align: left;
+}
+
+.single .span8 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.status-message {
+    text-align: center;
+    color: #666666;
+    font-size: 13px;
+    padding: 40px 0;
+}
+
+/* Responsive Breakpoints (preserving desktop, fixing <=568px mobile overflow) */
+@media only screen and (min-width: 769px) and (max-width: 1200px) {
+    .container {
+        width: 900px;
+        max-width: calc(100% - 40px);
+    }
+}
+
+@media only screen and (min-width: 569px) and (max-width: 768px) {
+    .container {
+        width: 740px;
+        max-width: calc(100% - 30px);
+    }
+
+    .portfolio_item {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+
+    .portfolio_item .innerpadding {
+        padding-left: 25px;
+    }
+
+    .portwrap {
+        margin-left: -25px;
+    }
+
+    .entry-title {
+        margin-bottom: 18px;
+    }
+}
+
+@media only screen and (max-width: 568px) {
+    .container {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    header {
+        padding: 30px 15px;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        letter-spacing: 1px !important;
+    }
+
+    h1 {
+        font-size: 23px;
+        line-height: 30px;
+    }
+
+    .module_html.span3 {
+        padding-bottom: 20px;
+    }
+
+    .module_html.span3 p {
+        line-height: 22px;
+    }
+
+    .portfolio_block {
+        margin-top: 20px;
+    }
+
+    .portwrap {
+        margin-left: 0;
+    }
+
+    .portfolio_item {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .portfolio_item .innerpadding {
+        padding-left: 0;
+    }
+
+    .optionset li {
+        line-height: 27px;
+        margin-right: 15px !important;
+        margin-left: 15px !important;
+    }
+
+    .optionset li:last-child {
+        margin-right: 15px !important;
+    }
+
+    .row .span8,
+    .row .span4 {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .entry-title {
+        margin-top: 0;
+        padding-top: 15px;
+        margin-bottom: 10px !important;
+    }
+}
